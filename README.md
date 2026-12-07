@@ -3,7 +3,7 @@
 
 # FileMaker AI Grammar
 
-**197 test vectors · 38 rules · 10 high-confidence AI traps · tested against real FileMaker Pro 26.0.2, re-checked on 26.1.**
+**197 test vectors · 38 rules · 10 high-confidence AI traps · tested against real FileMaker Pro 26.0.2, re-checked on 26.1.1
 
 Every vector here is a calculation expression run against a real FileMaker file, with the value it actually returned logged as the expected output — not assumed, not guessed, not carried over from another language's convention.
 
